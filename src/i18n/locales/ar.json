@@ -1,0 +1,102 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "attendance": "الحضور",
+    "targets": "الأهداف",
+    "notices": "الإشعارات",
+    "profile": "الملف الشخصي"
+  },
+  "auth": {
+    "portal": "بوابة فريق المبيعات",
+    "employeeId": "رقم الموظف",
+    "password": "كلمة المرور",
+    "idPlaceholder": "أدخل رقم الموظف",
+    "passwordPlaceholder": "أدخل كلمة المرور",
+    "signIn": "تسجيل الدخول",
+    "signingIn": "جارٍ تسجيل الدخول…"
+  },
+  "home": {
+    "hello": "مرحباً، {{name}} 👋",
+    "today": "اليوم:",
+    "notCheckedIn": "لم يتم تسجيل الحضور",
+    "monthlyTarget": "الهدف الشهري",
+    "progress": "التقدم",
+    "target": "الهدف",
+    "achieved": "المحقق",
+    "remaining": "المتبقي",
+    "latestNotice": "آخر إشعار",
+    "noNotices": "لا توجد إشعارات بعد."
+  },
+  "attendance": {
+    "title": "الحضور",
+    "branch": "الفرع",
+    "checkIn": "تسجيل الحضور",
+    "gettingLocation": "جارٍ تحديد الموقع…",
+    "inProgress": "جارٍ العمل",
+    "checkOut": "تسجيل الانصراف",
+    "checkingOut": "جارٍ تسجيل الانصراف…",
+    "checkedOut": "تم الانصراف",
+    "history": "سجل الحضور",
+    "noRecords": "لا توجد سجلات حضور.",
+    "previous": "السابق",
+    "next": "التالي",
+    "pageOf": "صفحة {{page}} من {{total}}",
+    "checkInSuccess": "تم تسجيل الحضور بنجاح!",
+    "checkOutSuccess": "تم تسجيل الانصراف بنجاح!",
+    "loadTodayFailed": "فشل تحميل حضور اليوم.",
+    "loadHistoryFailed": "فشل تحميل سجل الحضور."
+  },
+  "targets": {
+    "title": "هدف المبيعات",
+    "monthlyProgress": "التقدم الشهري",
+    "monthlyTarget": "الهدف الشهري",
+    "achieved": "المحقق",
+    "remaining": "المتبقي"
+  },
+  "notices": {
+    "title": "الإشعارات",
+    "none": "لا توجد إشعارات.",
+    "loadFailed": "فشل تحميل الإشعارات."
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "employeeInfo": "معلومات الموظف",
+    "fullName": "الاسم الكامل",
+    "employeeId": "رقم الموظف",
+    "branch": "الفرع",
+    "role": "المسمى الوظيفي",
+    "contactSecurity": "التواصل والأمان",
+    "contact": "رقم الاتصال",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "editAriaLabel": "تعديل {{field}}",
+    "emptyError": "لا يمكن أن يكون الحقل فارغاً.",
+    "saved": "تم الحفظ بنجاح.",
+    "saveFailed": "فشل الحفظ. يرجى المحاولة مرة أخرى."
+  },
+  "status": {
+    "in_progress": "جارٍ العمل",
+    "present": "حاضر",
+    "off": "إجازة",
+    "absent": "غائب",
+    "not_checked_in": "لم يتم تسجيل الحضور"
+  },
+  "errors": {
+    "employeeNotFound": "الموظف غير موجود.",
+    "incorrectPassword": "كلمة المرور غير صحيحة.",
+    "deviceConflict": "هذا الحساب نشط على جهاز آخر. يرجى تسجيل الخروج من ذلك الجهاز أولاً.",
+    "branchNotConfigured": "الفرع \"{{branch}}\" غير مُهيَّأ للسياج الجغرافي.",
+    "tooFar": "أنت بعيد جداً عن فرعك لتسجيل الحضور. يرجى التأكد من وجودك في موقع الفرع.",
+    "geoUnsupported": "تحديد الموقع الجغرافي غير مدعوم على هذا الجهاز.",
+    "permissionDenied": "تم رفض إذن الموقع. يرجى السماح بالوصول إلى الموقع والمحاولة مرة أخرى.",
+    "positionUnavailable": "معلومات الموقع غير متاحة. يرجى المحاولة مرة أخرى.",
+    "timeout": "انتهت مهلة طلب الموقع. يرجى المحاولة مرة أخرى.",
+    "unknownLocation": "حدث خطأ غير معروف في الموقع.",
+    "checkInFailed": "فشل تسجيل الحضور.",
+    "checkOutFailed": "فشل تسجيل الانصراف.",
+    "loginFailed": "فشل تسجيل الدخول."
+  },
+  "common": {
+    "logout": "تسجيل الخروج"
+  }
+}

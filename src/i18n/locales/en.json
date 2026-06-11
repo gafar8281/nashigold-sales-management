@@ -1,0 +1,102 @@
+{
+  "nav": {
+    "home": "Home",
+    "attendance": "Attendance",
+    "targets": "Targets",
+    "notices": "Notices",
+    "profile": "Profile"
+  },
+  "auth": {
+    "portal": "Sales Team Portal",
+    "employeeId": "Employee ID",
+    "password": "Password",
+    "idPlaceholder": "Enter your employee ID",
+    "passwordPlaceholder": "Enter your password",
+    "signIn": "Sign In",
+    "signingIn": "Signing in…"
+  },
+  "home": {
+    "hello": "Hello, {{name}} 👋",
+    "today": "Today:",
+    "notCheckedIn": "Not checked in",
+    "monthlyTarget": "Monthly Target",
+    "progress": "Progress",
+    "target": "Target",
+    "achieved": "Achieved",
+    "remaining": "Remaining",
+    "latestNotice": "Latest Notice",
+    "noNotices": "No notices yet."
+  },
+  "attendance": {
+    "title": "Attendance",
+    "branch": "Branch",
+    "checkIn": "Check In",
+    "gettingLocation": "Getting location…",
+    "inProgress": "In Progress",
+    "checkOut": "Check Out",
+    "checkingOut": "Checking out…",
+    "checkedOut": "Checked Out",
+    "history": "Attendance History",
+    "noRecords": "No attendance records found.",
+    "previous": "Previous",
+    "next": "Next",
+    "pageOf": "Page {{page}} of {{total}}",
+    "checkInSuccess": "Checked in successfully!",
+    "checkOutSuccess": "Checked out successfully!",
+    "loadTodayFailed": "Failed to load today's attendance.",
+    "loadHistoryFailed": "Failed to load attendance history."
+  },
+  "targets": {
+    "title": "Sales Target",
+    "monthlyProgress": "Monthly Progress",
+    "monthlyTarget": "Monthly Target",
+    "achieved": "Achieved",
+    "remaining": "Remaining"
+  },
+  "notices": {
+    "title": "Notices",
+    "none": "No notices available.",
+    "loadFailed": "Failed to load notices."
+  },
+  "profile": {
+    "title": "Profile",
+    "employeeInfo": "Employee Info",
+    "fullName": "Full Name",
+    "employeeId": "Employee ID",
+    "branch": "Branch",
+    "role": "Role",
+    "contactSecurity": "Contact & Security",
+    "contact": "Contact",
+    "email": "Email",
+    "password": "Password",
+    "editAriaLabel": "Edit {{field}}",
+    "emptyError": "Field cannot be empty.",
+    "saved": "Saved successfully.",
+    "saveFailed": "Failed to save. Please try again."
+  },
+  "status": {
+    "in_progress": "In progress",
+    "present": "Present",
+    "off": "Off",
+    "absent": "Absent",
+    "not_checked_in": "Not checked in"
+  },
+  "errors": {
+    "employeeNotFound": "Employee not found.",
+    "incorrectPassword": "Incorrect password.",
+    "deviceConflict": "This account is already active on another device. Please log out from that device first.",
+    "branchNotConfigured": "Branch \"{{branch}}\" is not configured for geofencing.",
+    "tooFar": "You are too far from your branch to check in. Please ensure you are at your branch location.",
+    "geoUnsupported": "Geolocation is not supported by this device.",
+    "permissionDenied": "Location permission denied. Please allow location access and try again.",
+    "positionUnavailable": "Location information is unavailable. Please try again.",
+    "timeout": "Location request timed out. Please try again.",
+    "unknownLocation": "An unknown location error occurred.",
+    "checkInFailed": "Check-in failed.",
+    "checkOutFailed": "Check-out failed.",
+    "loginFailed": "Login failed."
+  },
+  "common": {
+    "logout": "Logout"
+  }
+}
